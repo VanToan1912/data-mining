@@ -1,0 +1,1 @@
+An Face Emotion Regconition app, with the model trained with FER-2013 dataset 
